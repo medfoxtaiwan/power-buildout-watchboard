@@ -1,144 +1,144 @@
 {
- "updated": "2026-12-03",
- "generated": "2026-12-04",
+ "updated": "2026-12-04",
+ "generated": "2026-12-05",
  "prices": {
   "NRG": {
-   "price": 102.9,
-   "change_pct": 1.1,
-   "ytd": -35.4,
-   "date": "2026-12-03"
+   "price": 99.39,
+   "change_pct": -3.41,
+   "ytd": -37.6,
+   "date": "2026-12-04"
   },
   "VST": {
-   "price": 133.72,
-   "change_pct": -0.31,
-   "ytd": -17.1,
-   "date": "2026-12-03"
+   "price": 129.05,
+   "change_pct": -3.49,
+   "ytd": -20.0,
+   "date": "2026-12-04"
   },
   "CEG": {
-   "price": 263.5,
-   "change_pct": 0.9,
-   "ytd": -25.4,
-   "date": "2026-12-03"
+   "price": 248.05,
+   "change_pct": -5.86,
+   "ytd": -29.8,
+   "date": "2026-12-04"
   },
   "CWEN": {
-   "price": 33.28,
-   "change_pct": 3.39,
-   "ytd": 0.1,
-   "date": "2026-12-03"
+   "price": 32.74,
+   "change_pct": -1.62,
+   "ytd": -1.6,
+   "date": "2026-12-04"
   },
   "PPL": {
-   "price": 35.74,
-   "change_pct": 0.31,
-   "ytd": 2.1,
-   "date": "2026-12-03"
+   "price": 35.82,
+   "change_pct": 0.22,
+   "ytd": 2.3,
+   "date": "2026-12-04"
   },
   "DUK": {
-   "price": 131.35,
-   "change_pct": 0.03,
-   "ytd": 12.1,
-   "date": "2026-12-03"
+   "price": 132.17,
+   "change_pct": 0.62,
+   "ytd": 12.8,
+   "date": "2026-12-04"
   },
   "XEL": {
-   "price": 82.41,
-   "change_pct": 0.48,
-   "ytd": 11.6,
-   "date": "2026-12-03"
+   "price": 81.76,
+   "change_pct": -0.79,
+   "ytd": 10.7,
+   "date": "2026-12-04"
   },
   "EXC": {
-   "price": 46.26,
-   "change_pct": 0.3,
-   "ytd": 6.1,
-   "date": "2026-12-03"
+   "price": 45.96,
+   "change_pct": -0.65,
+   "ytd": 5.4,
+   "date": "2026-12-04"
   },
   "PWR": {
-   "price": 680.28,
-   "change_pct": 0.08,
-   "ytd": 61.2,
-   "date": "2026-12-03"
+   "price": 654.85,
+   "change_pct": -3.74,
+   "ytd": 55.2,
+   "date": "2026-12-04"
   },
   "MYRG": {
-   "price": 307.27,
-   "change_pct": 1.38,
-   "ytd": 40.6,
-   "date": "2026-12-03"
+   "price": 294.12,
+   "change_pct": -4.28,
+   "ytd": 34.6,
+   "date": "2026-12-04"
   },
   "STRL": {
-   "price": 325.08,
-   "change_pct": -0.78,
-   "ytd": 6.2,
-   "date": "2026-12-03"
+   "price": 301.53,
+   "change_pct": -7.24,
+   "ytd": -1.5,
+   "date": "2026-12-04"
   },
   "MTZ": {
-   "price": 192.57,
-   "change_pct": 1.15,
-   "ytd": -11.4,
-   "date": "2026-12-03"
+   "price": 181.06,
+   "change_pct": -5.98,
+   "ytd": -16.7,
+   "date": "2026-12-04"
   },
   "FIX": {
-   "price": 1250.67,
-   "change_pct": 0.58,
-   "ytd": 34.0,
-   "date": "2026-12-03"
+   "price": 1183.17,
+   "change_pct": -5.4,
+   "ytd": 26.8,
+   "date": "2026-12-04"
   },
   "LMB": {
-   "price": 58.14,
-   "change_pct": 1.1,
-   "ytd": -25.3,
-   "date": "2026-12-03"
+   "price": 57.78,
+   "change_pct": -0.62,
+   "ytd": -25.8,
+   "date": "2026-12-04"
   },
   "EME": {
-   "price": 691.78,
-   "change_pct": 0.7,
-   "ytd": 13.1,
-   "date": "2026-12-03"
+   "price": 669.82,
+   "change_pct": -3.17,
+   "ytd": 9.5,
+   "date": "2026-12-04"
   },
   "IESC": {
-   "price": 203.25,
-   "change_pct": -0.81,
-   "ytd": 4.5,
-   "date": "2026-12-03"
+   "price": 193.52,
+   "change_pct": -4.79,
+   "ytd": -0.5,
+   "date": "2026-12-04"
   },
   "AGX": {
-   "price": 316.16,
-   "change_pct": -1.24,
-   "ytd": 0.9,
-   "date": "2026-12-03"
+   "price": 314.64,
+   "change_pct": -0.48,
+   "ytd": 0.4,
+   "date": "2026-12-04"
   },
   "MOD": {
-   "price": 148.01,
-   "change_pct": 3.45,
-   "ytd": 10.9,
-   "date": "2026-12-03"
+   "price": 142.59,
+   "change_pct": -3.66,
+   "ytd": 6.8,
+   "date": "2026-12-04"
   },
   "VRT": {
-   "price": 205.54,
-   "change_pct": 1.27,
-   "ytd": 26.9,
-   "date": "2026-12-03"
+   "price": 191.54,
+   "change_pct": -6.81,
+   "ytd": 18.2,
+   "date": "2026-12-04"
   },
   "NVT": {
-   "price": 118.15,
-   "change_pct": 1.36,
-   "ytd": 15.9,
-   "date": "2026-12-03"
+   "price": 112.09,
+   "change_pct": -5.13,
+   "ytd": 9.9,
+   "date": "2026-12-04"
   },
   "POWL": {
-   "price": 183.13,
-   "change_pct": 0.63,
-   "ytd": 72.3,
-   "date": "2026-12-03"
+   "price": 168.85,
+   "change_pct": -7.8,
+   "ytd": 58.9,
+   "date": "2026-12-04"
   },
   "ETN": {
-   "price": 356.01,
-   "change_pct": 1.11,
-   "ytd": 11.8,
-   "date": "2026-12-03"
+   "price": 342.78,
+   "change_pct": -3.72,
+   "ytd": 7.6,
+   "date": "2026-12-04"
   },
   "HUBB": {
-   "price": 454.92,
-   "change_pct": 1.38,
-   "ytd": 2.4,
-   "date": "2026-12-03"
+   "price": 442.85,
+   "change_pct": -2.65,
+   "ytd": -0.3,
+   "date": "2026-12-04"
   },
   "ATKR": {
    "price": 94.96,
@@ -147,94 +147,94 @@
    "date": "2026-10-16"
   },
   "GEV": {
-   "price": 841.39,
-   "change_pct": 2.7,
-   "ytd": 28.7,
-   "date": "2026-12-03"
+   "price": 785.17,
+   "change_pct": -6.68,
+   "ytd": 20.1,
+   "date": "2026-12-04"
   },
   "BWXT": {
-   "price": 131.97,
-   "change_pct": 4.17,
-   "ytd": -23.6,
-   "date": "2026-12-03"
+   "price": 131.03,
+   "change_pct": -0.71,
+   "ytd": -24.2,
+   "date": "2026-12-04"
   },
   "TLN": {
-   "price": 398.27,
-   "change_pct": 3.24,
-   "ytd": 6.3,
-   "date": "2026-12-03"
+   "price": 380.78,
+   "change_pct": -4.39,
+   "ytd": 1.6,
+   "date": "2026-12-04"
   },
   "CCJ": {
-   "price": 68.07,
-   "change_pct": 1.26,
-   "ytd": -25.6,
-   "date": "2026-12-03"
+   "price": 66.05,
+   "change_pct": -2.97,
+   "ytd": -27.8,
+   "date": "2026-12-04"
   },
   "LEU": {
-   "price": 90.96,
-   "change_pct": 3.01,
-   "ytd": -62.5,
-   "date": "2026-12-03"
+   "price": 83.5,
+   "change_pct": -8.2,
+   "ytd": -65.6,
+   "date": "2026-12-04"
   },
   "NEE": {
    "price": 87.44,
-   "change_pct": -0.03,
+   "change_pct": 0.0,
    "ytd": 8.9,
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   "AEP": {
-   "price": 130.3,
-   "change_pct": 0.01,
-   "ytd": 13.0,
-   "date": "2026-12-03"
+   "price": 129.68,
+   "change_pct": -0.48,
+   "ytd": 12.5,
+   "date": "2026-12-04"
   },
   "SO": {
-   "price": 96.15,
-   "change_pct": 0.27,
-   "ytd": 10.3,
-   "date": "2026-12-03"
+   "price": 95.82,
+   "change_pct": -0.34,
+   "ytd": 9.9,
+   "date": "2026-12-04"
   },
   "PEG": {
-   "price": 76.8,
-   "change_pct": 0.31,
-   "ytd": -4.4,
-   "date": "2026-12-03"
+   "price": 76.26,
+   "change_pct": -0.7,
+   "ytd": -5.0,
+   "date": "2026-12-04"
   },
   "ETR": {
-   "price": 110.13,
-   "change_pct": 0.42,
-   "ytd": 19.1,
-   "date": "2026-12-03"
+   "price": 109.97,
+   "change_pct": -0.15,
+   "ytd": 19.0,
+   "date": "2026-12-04"
   },
   "WEC": {
-   "price": 119.33,
-   "change_pct": 0.49,
-   "ytd": 13.2,
-   "date": "2026-12-03"
+   "price": 119.32,
+   "change_pct": -0.01,
+   "ytd": 13.1,
+   "date": "2026-12-04"
   },
   "DTE": {
-   "price": 138.73,
-   "change_pct": -0.42,
-   "ytd": 7.6,
-   "date": "2026-12-03"
+   "price": 138.06,
+   "change_pct": -0.48,
+   "ytd": 7.0,
+   "date": "2026-12-04"
   },
   "PRIM": {
-   "price": 71.15,
-   "change_pct": 0.69,
-   "ytd": -42.7,
-   "date": "2026-12-03"
+   "price": 67.3,
+   "change_pct": -5.41,
+   "ytd": -45.8,
+   "date": "2026-12-04"
   },
   "HPS.A": {
-   "price": 208.52,
-   "change_pct": 3.96,
-   "ytd": 30.7,
-   "date": "2026-12-03"
+   "price": 192.21,
+   "change_pct": -7.82,
+   "ytd": 20.5,
+   "date": "2026-12-04"
   },
   "BE": {
-   "price": 227.18,
-   "change_pct": 0.62,
-   "ytd": 161.5,
-   "date": "2026-12-03"
+   "price": 215.51,
+   "change_pct": -5.14,
+   "ytd": 148.0,
+   "date": "2026-12-04"
   },
   "AES": {
    "price": 15.04,
@@ -243,52 +243,52 @@
    "date": "2026-12-01"
   },
   "OKLO": {
-   "price": 22.72,
-   "change_pct": 0.18,
-   "ytd": -68.3,
-   "date": "2026-12-03"
+   "price": 19.76,
+   "change_pct": -13.03,
+   "ytd": -72.5,
+   "date": "2026-12-04"
   },
   "SMR": {
-   "price": 3.91,
-   "change_pct": 1.82,
-   "ytd": -72.4,
-   "date": "2026-12-03"
+   "price": 3.56,
+   "change_pct": -8.95,
+   "ytd": -74.9,
+   "date": "2026-12-04"
   },
   "XE": {
-   "price": 9.39,
-   "change_pct": -0.42,
+   "price": 8.53,
+   "change_pct": -9.16,
    "ytd": null,
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   "NNE": {
-   "price": 9.96,
-   "change_pct": -0.1,
-   "ytd": -58.5,
-   "date": "2026-12-03"
+   "price": 8.57,
+   "change_pct": -13.96,
+   "ytd": -64.3,
+   "date": "2026-12-04"
   },
   "IMSR": {
-   "price": 2.81,
-   "change_pct": 4.85,
-   "ytd": -54.0,
-   "date": "2026-12-03"
+   "price": 2.79,
+   "change_pct": -0.71,
+   "ytd": -54.3,
+   "date": "2026-12-04"
   },
   "LTBR": {
-   "price": 3.62,
-   "change_pct": 0.56,
-   "ytd": -71.4,
-   "date": "2026-12-03"
+   "price": 3.38,
+   "change_pct": -6.63,
+   "ytd": -73.3,
+   "date": "2026-12-04"
   },
   "ASPI": {
-   "price": 2.43,
-   "change_pct": 0.21,
-   "ytd": -54.5,
-   "date": "2026-12-03"
+   "price": 2.34,
+   "change_pct": -3.9,
+   "ytd": -56.3,
+   "date": "2026-12-04"
   },
   "D": {
-   "price": 69.83,
-   "change_pct": -0.16,
-   "ytd": 19.2,
-   "date": "2026-12-03"
+   "price": 69.17,
+   "change_pct": -0.95,
+   "ytd": 18.1,
+   "date": "2026-12-04"
   }
  }
 }
